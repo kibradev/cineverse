@@ -9,12 +9,10 @@ namespace CineVerse.Helpers // <-- Burası önemli, klasör adınla uyumlu olsun
     {
         public static bool SendTicketEmail(string toEmail, string userName, string movieTitle, string salon, string date, string time, string seat, string posterUrl)
         {
-            // ... (Az önceki kodların aynısı buraya gelecek) ...
             try
             {
-                // GÖNDERİCİ AYARLARI (Burayı doldurmayı unutma)
-                string senderEmail = "kibaremir55@gmail.com";
-                string senderPass = "gxqzcpyuncsftwvg";
+                string senderEmail = "";
+                string senderPass = "";
 
                 SmtpClient client = new SmtpClient("smtp.gmail.com", 587);
                 client.EnableSsl = true;
@@ -62,4 +60,5 @@ namespace CineVerse.Helpers // <-- Burası önemli, klasör adınla uyumlu olsun
             }
         }
     }
+
 }
